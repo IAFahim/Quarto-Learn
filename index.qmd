@@ -1,7 +1,9 @@
 ---
-title: "Quarto-Learn"
+title: "Marimo in Quarto"
 ---
 
-This is a Quarto website.
+# Test marimo in Quarto
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+```{python}
+print("Hello world")
+```
