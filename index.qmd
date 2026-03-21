@@ -1,9 +1,0 @@
----
-title: "Marimo in Quarto"
----
-
-# Test marimo in Quarto
-
-```{python}
-print("Hello world")
-```
